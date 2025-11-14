@@ -1,0 +1,940 @@
+*{
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+    scroll-behavior: smooth; 
+
+
+} 
+body {
+ 
+    overflow-x: hidden;
+}
+header {
+height: 100vh;
+background: url("home_bg.jpeg") center center/cover no-repeat;
+
+}
+header::before {
+content: "";
+position: absolute;
+top: 0;
+left: 0; 
+width: 100%;
+height: 100%;
+background: rgb(0, 0, 0, 0.6);
+} 
+header .nava{
+    display: flex; 
+    justify-content: space-between; 
+
+}
+header .logo{ 
+    display: flex;
+    flex-wrap: wrap;
+ filter: brightness(100%); 
+ width: 10rem; 
+
+ z-index: 11;
+}
+header  {
+z-index: 10;
+} 
+header nav{
+    filter: brightness(100%); 
+    display: flex; 
+    gap: 3rem; 
+    padding-right: 3rem;
+
+    align-items: center;
+    flex-wrap: wrap;
+     
+    
+} 
+header nav a{ 
+    color: white;  
+    text-decoration: none; 
+    font-size: 25px; 
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
+    display: inline-block; 
+    transition: 0.6s ;
+
+} 
+.con nav a:hover{
+    color: yellow; 
+     
+    transform: scale(1.1);
+} 
+.con .head-title{
+    text-align: center; 
+    position: relative;
+    top: 12rem; 
+    color: white; 
+    word-spacing: 3px; 
+    font-size: 35px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif; 
+
+}  
+.con .head-title span{
+    color: orange;
+} 
+.con .head-title p{ 
+    text-align: center; 
+    position: relative;
+    top: 2rem; 
+    color: white; 
+    word-spacing: 3px; 
+    font-size: 17px; 
+    opacity: 0.7;
+
+} 
+.con .head-title a{
+    position: relative; 
+    top: 7rem; 
+    color: white; 
+    text-decoration: none; 
+    font-size: 17px; 
+    width: auto; 
+    height: auto; 
+    border: 1px solid; 
+    padding: 18px 28px; 
+    border-radius: 8px; 
+    transition: 0.5s; 
+    display: inline-block;
+}  
+.con  .head-title a:hover{
+    transform: scale(1.1);  
+   
+    background-color: brown; 
+
+
+} 
+.hero h3{
+    text-align: center; 
+    font-size: 60px; 
+    margin-top: 5rem;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
+    opacity: 0.9; 
+} 
+.hero .hero-title{
+    text-align: center; 
+    position: relative; 
+    margin-top: 3rem;
+    text-transform: capitalize; 
+    font-size: 25px; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    opacity: 0.8;
+} 
+.hero .hero-title1{
+    width: 50rem; 
+    line-height: 3rem;
+    height: 10rem; 
+    font-size: 30px; 
+    position: relative; 
+    top: 10rem; 
+    margin-left: 3rem;
+    opacity: 0.7; 
+    font-family: sans-serif; 
+    margin-bottom:30px ;
+} 
+.hero  a{ 
+    text-decoration: none; 
+    position: relative; 
+    left: 8rem; 
+    width: auto; 
+    height: auto; 
+    border: 1px solid black; 
+    padding: 20px 45px; 
+    font-size: 35px; 
+    color: white; 
+    background-color: rgb(17, 16, 16); 
+    letter-spacing: 2px; 
+    border-radius: 30px; 
+    display: inline-block; 
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
+        transition: 0.4s;
+
+} 
+.hero a:hover{
+    transform: scale(1.1); 
+
+}
+.hero img{
+    position: relative; 
+    left: 65rem; 
+    /* top: 4rem;  */
+    margin-bottom: 6rem; 
+        transition: 0.5s;
+} 
+.hero img:hover{
+    transform: scale(1.05); 
+
+} 
+.hero img::after{ 
+    transform: scale(1);
+    transition: 0.3s; 
+} 
+.middle { 
+    background:url("offer-background.jpg") center/cover no-repeat; 
+    height: 100vh; 
+    width: 100%;
+   
+
+ 
+    display: flex; 
+    justify-content: space-around; 
+    align-items: center; 
+
+
+} 
+.middle img {
+  animation: spin 14s linear infinite;
+} 
+.middle img:hover{
+    transform: scale(1.09); 
+    transition: 0.4s;
+}
+
+/* الحركة نفسها */
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+} 
+
+.title-middle {
+    text-align: center; 
+    position: relative; 
+    top: 12rem; 
+    color: white;
+} 
+.title-middle h4{
+    font-size: 60px; 
+    color: orange;
+    margin-bottom: 30px; 
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif ;
+}   
+.title-middle p{
+    opacity: 0.8; 
+    font-size: 20px; 
+    font-family: sans-serif;
+
+} 
+.middle .img1 h5{ 
+    position: relative; 
+    left: 2rem; 
+    margin-top: 1.5rem; 
+    color: white;
+    font-size: 35px; 
+    font-weight: 900; 
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
+} 
+.middle .img1 p{
+    color: white; 
+    position: relative; 
+    right: 2rem; 
+    margin-top: 1.5rem; 
+    line-height: 30px; 
+    font-size: 20px; 
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}  
+.middle .img1 span{
+    position: relative; 
+    left: 5rem;
+} 
+.middle .img1 .del1 { 
+    color: orange; 
+    margin-top: 3rem; 
+    position: relative; 
+    top: 1rem; 
+    font-size: 25px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+} 
+.middle .img1  del{
+    color: white; 
+    font-size: 19px;
+} 
+.middle .img1 img{
+    position: relative; 
+    left: 1rem;
+}  
+
+
+
+
+.middle .img2 h5{ 
+    position: relative; 
+    left: 2rem; 
+    margin-top: 1.5rem; 
+    color: white;
+    font-size: 35px; 
+    font-weight: 900; 
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+} 
+.middle .img2 p{
+    color: white; 
+    position: relative; 
+    right: 2rem; 
+    margin-top: 1.5rem; 
+    line-height: 30px; 
+    font-size: 20px; 
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}  
+.middle .img2 span{
+    position: relative; 
+    left: 6rem;
+} 
+.middle .img2 .del2 { 
+    color: orange; 
+    margin-top: 3rem; 
+    position: relative; 
+    top: 1rem; 
+    font-size: 25px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+} 
+.middle .img2  del{
+    color: white; 
+    font-size: 19px; 
+    position: relative; 
+    right: 0.4rem;
+} 
+.middle .img2 img{
+    position: relative; 
+    left: 2rem;
+}  
+.middle .img2 .del2 p , del{
+    position: relative; 
+    left: 0.5rem;
+}  
+
+
+
+
+
+
+.middle .img3 h5{ 
+    position: relative; 
+    left: 2rem; 
+    margin-top: 1.5rem; 
+    color: white;
+    font-size: 35px; 
+    font-weight: 900; 
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+} 
+.middle .img3 p{
+    color: white; 
+    position: relative; 
+    right: 1rem; 
+    margin-top: 1.5rem; 
+    line-height: 30px; 
+    font-size: 20px; 
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}  
+.middle .img3 span{
+    position: relative; 
+    left: 6rem;
+} 
+.middle .img3 .del3 { 
+    color: orange; 
+    margin-top: 3rem; 
+    position: relative; 
+    top: 1rem; 
+    font-size: 25px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+} 
+.middle .img3  del{
+    color: white; 
+    font-size: 19px; 
+    position: relative; 
+    right: 0.4rem;
+} 
+.middle .img3 img{
+    position: relative; 
+    left: 2rem;
+}  
+.middle .img3 .del3 del{ 
+
+    position: relative; 
+    right: 0.5rem;
+} 
+del{ 
+    
+    display: inline-block; 
+    transform: translate(-1rem);
+    position: relative; 
+    right: 3rem;
+} 
+
+.grid-sections{
+    display: flex; 
+     
+    margin-top: 4rem; 
+    align-items: center; 
+    justify-content: space-evenly;
+
+    
+    
+
+
+} 
+
+.grid .grid-title{
+    text-align: center; 
+    margin-top: 4rem; 
+} 
+.grid .grid-title h4 { 
+    font-size: 60px; 
+    font-family:  sans-serif;
+
+} 
+.grid .grid-title p{
+    margin-top: 3rem; 
+    font-size: 23px; 
+    opacity: 0.7; 
+    font-family:  'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.grid1{
+    margin-right: 15rem; 
+}
+
+.grid-sections h6{
+    font-size: 19px; 
+    position: relative; 
+    bottom: 8rem; 
+    left: 9rem;
+
+} 
+.grid .grid-sections img{
+    width: 8rem; 
+    border-radius: 80px; 
+
+}
+.grid-sections p{
+    position: relative; 
+    bottom: 5rem; 
+    left: 9rem; 
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
+    text-transform: capitalize;
+} 
+.grid-sections h6{
+    font-size: 22px; 
+    text-transform: uppercase; 
+    font-family:  sans-serif; 
+    filter: brightness(80%); 
+    opacity: 0.8;
+} 
+.grid-sections span{
+    position: relative; 
+    left: 0rem; 
+    color: orange;
+} 
+.grid-sections hr{
+    position: relative; 
+    bottom: 6.6rem; 
+    left: 9rem; 
+    border: 0.5px dashed black; 
+    opacity: 0.3;
+}
+ /* .grid-section1 span{
+    position: relative; 
+    left: 8rem;
+}    */
+.grid-section1:hover{
+    transform: scale(1.09); 
+    transition: 0.3s; 
+
+}
+/* .grid-section2 span{
+    position: relative; 
+    left: 4rem;
+}  */
+.grid-section2:hover{ 
+        transform: scale(1.09); 
+    transition: 0.3s; 
+
+}
+/* .grid-section3 span{ 
+    position: relative; 
+    left: 9.3rem;
+
+}   */
+.grid-section3:hover{
+        transform: scale(1.09); 
+    transition: 0.3s; 
+}
+/* .grid-section4 span{
+    position: relative; 
+    left: 9.8rem;
+}  */
+.grid-section4:hover{
+        transform: scale(1.09); 
+    transition: 0.3s; 
+}
+/* .grid-section5 span{
+    position: relative; 
+    left: 3rem;
+}   */
+.grid-section5:hover{
+        transform: scale(1.09); 
+    transition: 0.3s; 
+}
+/* .grid-section6 span{
+    position: relative; 
+    left: 9rem;
+}  */
+.grid-section6:hover{
+        transform: scale(1.09); 
+    transition: 0.3s; 
+}
+/* .grid-section7 span{
+    position: relative; 
+    left: 10.9rem;
+}   */
+ .grid-section7:hover{
+        transform: scale(1.09); 
+    transition: 0.3s; 
+} 
+/* .grid-section8 span{
+    position: relative; 
+    left: 10.4rem;
+}   */
+.grid-section8:hover{
+        transform: scale(1.09); 
+    transition: 0.3s; 
+}
+/* .grid-section9 span{
+    position: relative; 
+    left: 9.5rem;
+}  */
+.grid-section9:hover{
+        transform: scale(1.09); 
+    transition: 0.3s; 
+}
+/* .grid-section10 span{
+    position: relative; 
+    left: 11rem;
+}  */
+.grid-section10:hover{
+        transform: scale(1.09); 
+    transition: 0.3s; 
+}
+/* .grid-section11 span{
+    position: relative; 
+    left: 5.6rem;
+}   */
+.grid-section11:hover{
+        transform: scale(1.09); 
+    transition: 0.3s; 
+}
+/* .grid-section12 span{
+    position: relative; 
+    left: 6rem;
+}   */
+.grid-section12:hover{
+        transform: scale(1.09); 
+    transition: 0.3s; 
+}  */
+.grid span{
+    float: right; 
+    display: flex; 
+
+}
+ .button{
+    display: inline-block; 
+    justify-content: flex-end; 
+    position: relative; 
+    top: 76rem; 
+    left: 3rem;
+    width: auto; 
+    height: auto; 
+    border: 1px solid black; 
+    padding: 12px 40px; 
+    font-size: 25px; 
+
+    border: none; 
+    border-radius: 20px;
+    color: white; 
+    background-color: rgb(247, 186, 73);
+} 
+.button a{
+    text-decoration: none; 
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
+    color: white; 
+    margin-top: 50px;
+} 
+.button:hover{
+    transform: scale(1.09); 
+    transition: 0.4s;
+} 
+
+
+.time-items{ 
+    display: flex; 
+    justify-content: space-around; 
+    align-items: center; 
+    position: relative;
+    top: 10rem; 
+    background: url("daytime_bg.jpeg"); 
+    width: 100%;
+    background-position: center; 
+    background-size: cover; 
+    padding: 45px; 
+} 
+.day-item h3{ 
+    font-weight: bold; 
+    font-size: 25px; 
+    color: white; 
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+} 
+
+.day-item p{
+    display: flex; 
+    justify-content: space-evenly; 
+    margin-top: 20px; 
+    color: white; 
+    font-family: sans-serif;
+} 
+.day-item{
+    transition: 0.3s;
+} 
+.day-item:hover{
+    transform: scale(1.09);
+} 
+
+.gallery{
+    background-image: url("offer-background.jpg");
+    width: 100%;
+    height: 95vh;
+    background: no-repeat cover; 
+    margin-top: 10rem; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center;
+    
+}
+.gallery h2{
+    color: white;
+}
+.galleries img{
+    margin: 50px; 
+    position: relative; 
+    left: 10rem; 
+    top: 5rem; 
+    object-fit: cover;
+    width: 20%;
+    height: 250px;
+    border-radius: 12px;
+    transition: 0.5s all ease-in-out;
+}
+.galleries img:hover{
+    transform: scale(1.08);
+} 
+.title h3{
+    position: relative; 
+    top: 15rem; 
+    text-align: center; 
+    color: white; 
+    font-size: 55px; 
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+} 
+.last{
+    display: flex; 
+    justify-content: center; 
+    padding: 5rem; 
+    flex-wrap: wrap;
+
+} 
+.Adress h3{
+    font-size: 50px; 
+    line-height: 8rem; 
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
+    opacity: 0.9;
+} 
+.Adress i{
+    color: orange; 
+    margin-right: 7px;
+}
+
+.Adress p{
+    line-height: 3rem; 
+    font-size: 22px; 
+    opacity: 0.6; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+} 
+.social-icons i{ 
+    font-size: 40px; 
+    margin: 3px; 
+    width: auto; 
+    height: auto; 
+    border: 1px solid black; 
+    padding: 15px; 
+        background-color: rgb(38, 38, 38);
+    color: white; 
+    border-radius: 50px;
+    transition: 0.3s all ease;
+}  
+.social-icons i:hover{
+    transform: scale(1.11);
+}
+.login{ 
+    width:300px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px; 
+    margin-left: 15rem; 
+    margin-top: 5rem;  
+    
+    
+} 
+.login input{ 
+    margin: 25px;
+    padding: 5px; 
+    border: none; 
+    padding: 1rem; 
+    font-size:20px;
+} 
+.login textarea{
+    margin:10px; 
+    margin-right: 3rem; 
+    padding: 1rem; 
+    border: none; 
+    margin: 25px;
+    font-size: 20px;
+} 
+input[type="button"]{
+    margin-top: 7rem; 
+    width: auto; 
+    height: auto; 
+    border: 1px solid black; 
+    background-color: rgb(248, 179, 50); 
+    color: white; 
+    text-transform: uppercase; 
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
+    border: none; 
+    border-radius: 20px; 
+    padding: 17px 45px; 
+    cursor: pointer; 
+    transition: 0.3s all ease ; 
+}  
+input[type="button"]:hover{
+    transform: scale(1.1);
+} 
+footer{
+    background-color: rgb(38, 38, 38); 
+    text-align: center; 
+    color: white; 
+    height: 5vh; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    font-size: 23px; 
+    word-spacing: 5px; 
+    font-family: sans-serif;
+} 
+footer span{
+    font-style: italic; 
+    word-spacing: 1px;
+}
+@media (max-width: 768px){ 
+
+   header nav a{ 
+        font-size: 19px; 
+        display: flex; 
+        justify-content: space-evenly; 
+ 
+         flex-grow: 1;
+        
+    } 
+    header{
+        height: 100vh; 
+        filter: brightness(100%); 
+        width: 100%; 
+
+       
+        
+    } 
+    header h2{
+        font-size: 50px;
+    } 
+    .con .head-title p{
+        font-size: 17px; 
+        width: 95%;
+    }
+    .logo img{
+        width: 3rem; 
+
+        
+    } 
+    .middle { 
+        display: flex; 
+        flex-direction: column; 
+        height: 200vh; 
+
+        
+
+
+       
+    } 
+    .img1{
+        position: relative; 
+        left: 4rem; 
+        width: 70%; 
+        top: 10rem;
+
+    } 
+    .img1 img{
+        width: 200px; 
+    } 
+   .middle .img1 h5{
+        font-size: 25px; 
+        position: relative; 
+        right: 2rem;
+    } 
+    .middle .img1 p{
+        font-size: 15px;
+    }
+    .middle .img1 .del1 {
+        font-size: 20px; 
+ 
+
+    }
+    .img2{
+                position: relative; 
+        left: 4rem; 
+        width: 70%; 
+        top: 5rem;
+    } 
+    .img2 img{ 
+                width: 200px; 
+
+    }  
+  .middle  .img2 h5{ 
+            font-size: 25px; 
+        position: relative; 
+        right: 2rem;
+
+  } 
+  .middle .img2 p{
+            font-size: 15px;
+  } 
+  .middle .img2 .del2{ 
+            font-size: 20px;  
+            position: relative; 
+            margin-right: 1rem;
+    
+  }
+    .img3{ 
+                        position: relative; 
+        left: 4rem; 
+        width: 70%; 
+
+
+    } 
+    .img3 img{
+                width: 200px; 
+    } 
+.middle .img3 h5{ 
+                font-size: 25px; 
+        position: relative; 
+        right: 2rem;
+
+} 
+  .middle .img3 p{
+            font-size: 15px;
+  } 
+  .middle .img3 .del3{ 
+            font-size: 20px;  
+            position: relative; 
+            margin-right: 1rem;
+    
+  }
+
+    .hero {
+        width: 100%; 
+        height: 160vh;
+        padding: 0; 
+
+        
+    } 
+    .hero-title{
+        text-align: center;
+    }
+    .hero a{
+        position: relative; 
+        bottom: 10rem;
+    }
+.hero .hero-title1 {
+        font-size: 20px; 
+        position: relative; 
+        padding: 1px; 
+        width: 25rem;
+
+    } 
+    .hero a{
+        width: 50%; 
+        font-size: 20px; 
+        position: relative; 
+        top: 5rem; 
+   
+        border: 1px solid black;
+    }
+    .hero img{
+        position: relative; 
+        left: 2rem; 
+        top: 40rem; 
+        width: 85%;
+    } 
+    
+} 
+.time-items{
+    width: 100%;
+} 
+.day-item{
+    display: flex; 
+    flex-direction: column;
+
+}
+.day-item img{ 
+    width: 3rem;
+
+} 
+.day-item p{
+    font-size: 13px; 
+    margin: 0.5rem;
+} 
+.day-item h3{
+    font-size: 15px;
+}
+
+
+@media (max-width:361px){
+    header .logo {
+        width: 7rem; 
+        
+    }
+} 
+@media (min-width: 1025px){
+    body{
+        display: flex; 
+        flex-direction: column; 
+        flex-wrap: wrap;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
